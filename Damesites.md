@@ -24,3 +24,10 @@
     - Loc: Hokkaido, Japan
     - Picuture was taken by Yuji Sode on [2019-01-14]
 
+<img width=300 src="https://user-images.githubusercontent.com/19919184/51105854-84ac7380-182d-11e9-9d0d-60978a320e79.JPG" alt="damesitessugata_20190114_1a">  
+
+**_Damesites_ _sugata_**
+
+    - Damesites sugata
+    - Loc: Hokkaido, Japan
+    - Picuture was taken by Yuji Sode on [2019-01-14]
