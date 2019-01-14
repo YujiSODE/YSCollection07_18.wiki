@@ -5,7 +5,7 @@ Welcome to the YSCollection07_18 wiki!
 - [_Serpulorbis_](https://github.com/YujiSODE/YSCollection07_18/wiki/Serpulorbis)
 
 ## Class Bivavia
-- [_Apiotrigonia_]()
+- [_Apiotrigonia_](https://github.com/YujiSODE/YSCollection07_18/wiki/Apiotrigonia)
 
 ## Class Cephalopoda
 - [_Damesites_]()
