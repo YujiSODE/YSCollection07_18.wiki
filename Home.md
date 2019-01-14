@@ -8,5 +8,5 @@ Welcome to the YSCollection07_18 wiki!
 - [_Apiotrigonia_](https://github.com/YujiSODE/YSCollection07_18/wiki/Apiotrigonia)
 
 ## Class Cephalopoda
-- [_Damesites_]()
+- [_Damesites_](https://github.com/YujiSODE/YSCollection07_18/wiki/Damesites)
 
