@@ -9,4 +9,4 @@ Welcome to the YSCollection07_18 wiki!
 
 ## Class Cephalopoda
 - [_Damesites_](https://github.com/YujiSODE/YSCollection07_18/wiki/Damesites)
-
+- [_Neophylloceras_](https://github.com/YujiSODE/YSCollection07_18/wiki/Neophylloceras)
