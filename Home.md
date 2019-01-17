@@ -1,4 +1,4 @@
-Welcome to the YSCollection07_18 wiki!
+Welcome to the `YSCollection07_18`!
 # Contents
 ## Class Gastropoda
 - [_Tonna_](https://github.com/YujiSODE/YSCollection07_18/wiki/Tonna)
