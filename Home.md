@@ -11,3 +11,4 @@ Welcome to the `YSCollection07_18`!
 - [_Damesites_](https://github.com/YujiSODE/YSCollection07_18/wiki/Damesites)
 - [_Neophylloceras_](https://github.com/YujiSODE/YSCollection07_18/wiki/Neophylloceras)
 - [_Eupachydiscus_](https://github.com/YujiSODE/YSCollection07_18/wiki/Eupachydiscus)
+- [_Hauericeras_](https://github.com/YujiSODE/YSCollection07_18/wiki/Hauericeras)
