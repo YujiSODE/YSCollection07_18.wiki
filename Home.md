@@ -5,6 +5,7 @@ Welcome to the `YSCollection07_18`!
 - [_Serpulorbis_](https://github.com/YujiSODE/YSCollection07_18/wiki/Serpulorbis)
 
 ## Class Bivalvia
+- [_Acila_](https://github.com/YujiSODE/YSCollection07_18/wiki/Acila)
 - [_Apiotrigonia_](https://github.com/YujiSODE/YSCollection07_18/wiki/Apiotrigonia)
 
 ## Class Cephalopoda
