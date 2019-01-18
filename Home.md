@@ -4,7 +4,7 @@ Welcome to the `YSCollection07_18`!
 - [_Tonna_](https://github.com/YujiSODE/YSCollection07_18/wiki/Tonna)
 - [_Serpulorbis_](https://github.com/YujiSODE/YSCollection07_18/wiki/Serpulorbis)
 
-## Class Bivavia
+## Class Bivalvia
 - [_Apiotrigonia_](https://github.com/YujiSODE/YSCollection07_18/wiki/Apiotrigonia)
 
 ## Class Cephalopoda
