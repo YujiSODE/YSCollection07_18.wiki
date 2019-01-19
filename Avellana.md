@@ -4,7 +4,7 @@
 ![avellanasp_20190119_3a](https://user-images.githubusercontent.com/19919184/51433119-16c9d700-1c87-11e9-8386-7517f3393b43.JPG)
 ![avellanasp_20190119_3b](https://user-images.githubusercontent.com/19919184/51433120-16c9d700-1c87-11e9-94e3-dd4fb01848bb.JPG)  
 
-**_Avellana_ sp.: `1a` to `3b`**  
+**_Avellana_ sp.**  
 
     - Avellana sp.
     - Loc: Hokkaido, Japan
