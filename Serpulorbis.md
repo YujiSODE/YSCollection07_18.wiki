@@ -14,4 +14,4 @@
 
     - Serpulorbis imbricatus
     - Loc: Ehime, Japan
-    - Picuture was taken by Yuji Sode on [2019-01-11]
+    - Picture was taken by Yuji Sode on [2019-01-11]
