@@ -6,4 +6,4 @@
 
     - Neophylloceras ramosum
     - Loc: Hokkaido, Japan
-    - Picuture was taken by Yuji Sode on [2019-01-16]
+    - Picture was taken by Yuji Sode on [2019-01-16]
