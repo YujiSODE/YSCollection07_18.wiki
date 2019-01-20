@@ -6,7 +6,7 @@
 
     - Damesites damesi damesi
     - Loc: Hokkaido, Japan
-    - Picuture was taken by Yuji Sode on [2019-01-14]
+    - Picture was taken by Yuji Sode on [2019-01-14]
 
 <img width=300 src="https://user-images.githubusercontent.com/19919184/51105427-495d7500-182c-11e9-8384-bcdb0d02cfce.JPG" alt="damesitesaffdamesidamesi_20190114_2a">  
 
@@ -14,7 +14,7 @@
 
     - Damesites aff. damesi damesi
     - Loc: Hokkaido, Japan
-    - Picuture was taken by Yuji Sode on [2019-01-14]
+    - Picture was taken by Yuji Sode on [2019-01-14]
 
 <img width=300 src="https://user-images.githubusercontent.com/19919184/51105697-1071d000-182d-11e9-8057-f1550cb9f92d.JPG" alt="damesitesintermedius_20190114_1a">  
 
@@ -22,7 +22,7 @@
 
     - Damesites intermedius
     - Loc: Hokkaido, Japan
-    - Picuture was taken by Yuji Sode on [2019-01-14]
+    - Picture was taken by Yuji Sode on [2019-01-14]
 
 <img width=300 src="https://user-images.githubusercontent.com/19919184/51105854-84ac7380-182d-11e9-9d0d-60978a320e79.JPG" alt="damesitessugata_20190114_1a">  
 
@@ -30,4 +30,4 @@
 
     - Damesites sugata
     - Loc: Hokkaido, Japan
-    - Picuture was taken by Yuji Sode on [2019-01-14]
+    - Picture was taken by Yuji Sode on [2019-01-14]
