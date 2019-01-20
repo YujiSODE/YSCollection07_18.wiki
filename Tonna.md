@@ -7,4 +7,4 @@
 
     - Tonna sp. cf. luteostoma
     - Loc: Japan
-    - Picuture was taken by Yuji Sode on [2019-01-10]
+    - Picture was taken by Yuji Sode on [2019-01-10]
