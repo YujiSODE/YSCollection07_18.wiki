@@ -10,6 +10,7 @@ Welcome to the `YSCollection07_18`!
 - [_Apiotrigonia_](https://github.com/YujiSODE/YSCollection07_18/wiki/Apiotrigonia)
 
 ## Class Cephalopoda
+- [_Hyphantoceras_](https://github.com/YujiSODE/YSCollection07_18/wiki/Hyphantoceras)
 - [_Hauericeras_](https://github.com/YujiSODE/YSCollection07_18/wiki/Hauericeras)
 - [_Eupachydiscus_](https://github.com/YujiSODE/YSCollection07_18/wiki/Eupachydiscus)
 - [_Neophylloceras_](https://github.com/YujiSODE/YSCollection07_18/wiki/Neophylloceras)
