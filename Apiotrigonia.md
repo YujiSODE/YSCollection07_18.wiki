@@ -8,4 +8,4 @@
 
     - aff. Apiotrigonia sp.
     - Loc: Japan
-    - Picuture was taken by Yuji Sode on [2019-01-14]
+    - Picture was taken by Yuji Sode on [2019-01-14]
