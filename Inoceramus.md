@@ -25,3 +25,11 @@
     - Inoceramus naumanni
     - Loc: Hokkaido, Japan
     - Picture was taken by Yuji Sode on [2019-01-24]
+
+<img width=300 src="https://user-images.githubusercontent.com/19919184/51674677-ab7c5e00-2014-11e9-977d-b2f6afb8f039.JPG" alt="inoceramusafforientalisorientalis_20190124_1a">  
+
+**_Inoceramus_ aff. _orientalis_ _orientalis_**  
+
+    - Inoceramus  orientalis  orientalis
+    - Loc: Hokkaido, Japan
+    - Picture was taken by Yuji Sode on [2019-01-24]
