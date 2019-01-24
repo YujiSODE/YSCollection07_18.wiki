@@ -15,3 +15,13 @@
     - Inoceramus elegans
     - Loc: Hokkaido, Japan
     - Picture was taken by Yuji Sode on [2019-01-21]
+
+<img width=300 src="https://user-images.githubusercontent.com/19919184/51674574-5a6c6a00-2014-11e9-891d-c93f515e5ad8.JPG" alt="inoceramusnaumanni_20190124_1a">
+<img width=300 src="https://user-images.githubusercontent.com/19919184/51674575-5a6c6a00-2014-11e9-9ea1-6ba303306c60.JPG" alt="inoceramusnaumanni_20190124_2a">
+<img width=300 src="https://user-images.githubusercontent.com/19919184/51674576-5a6c6a00-2014-11e9-8c3e-80a2eea52a14.JPG" alt="inoceramusnaumanni_20190124_3a">  
+
+**_Inoceramus_ _naumanni_**  
+
+    - Inoceramus naumanni
+    - Loc: Hokkaido, Japan
+    - Picture was taken by Yuji Sode on [2019-01-24]
