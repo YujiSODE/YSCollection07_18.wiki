@@ -23,7 +23,7 @@ Welcome to the `YSCollection07_18`!
 ## Phylum Arthropoda
 ## Subphylum Crustacea
 ### Class Malacostraca
-- [_Linuparus_]()
+- [_Linuparus_](https://github.com/YujiSODE/YSCollection07_18/wiki/Linuparus)
 
 ______
 # How to cite sample image
