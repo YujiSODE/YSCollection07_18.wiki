@@ -1,7 +1,7 @@
 # Genus _Linuparus_
 
-![linuparussp_20190128_1a](https://user-images.githubusercontent.com/19919184/51822166-cbff2d80-231e-11e9-996e-77ec7522d011.JPG)
-![linuparussp_20190128_2a](https://user-images.githubusercontent.com/19919184/51822167-cbff2d80-231e-11e9-8f48-62c67dd74aee.JPG)  
+<img width=300 src="https://user-images.githubusercontent.com/19919184/51822166-cbff2d80-231e-11e9-996e-77ec7522d011.JPG" alt="linuparussp_20190128_1a">
+<img width=300 src="https://user-images.githubusercontent.com/19919184/51822167-cbff2d80-231e-11e9-8f48-62c67dd74aee.JPG" alt="linuparussp_20190128_2a">  
 
 **_Linuparus_ sp.**  
 
