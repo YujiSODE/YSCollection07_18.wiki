@@ -5,6 +5,6 @@
 
 **_Linuparus_ sp.**  
 
-    - Linuparus
+    - Linuparus sp.
     - Loc: Hokkaido, Japan
     - Picture was taken by Yuji Sode on [2019-01-28]
