@@ -10,3 +10,12 @@
     - Hyphantoceras orientale
     - Loc: Hokkaido, Japan
     - Picture was taken by Yuji Sode on [2019-01-19]
+
+![hyphantocerasorientale_20190208_1a](https://user-images.githubusercontent.com/19919184/52486155-c0a0e180-2bfd-11e9-967d-8920728f47d7.JPG)
+![hyphantocerasorientale_20190208_1b](https://user-images.githubusercontent.com/19919184/52486158-c0a0e180-2bfd-11e9-81f9-ae77615b15e7.JPG)  
+
+**_Hyphantoceras_ _orientale_**  
+
+    - Hyphantoceras orientale
+    - Loc: Hokkaido, Japan
+    - Picture was taken by Yuji Sode on [2019-02-08]
