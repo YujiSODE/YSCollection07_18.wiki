@@ -31,3 +31,11 @@
     - Damesites sugata
     - Loc: Hokkaido, Japan
     - Picture was taken by Yuji Sode on [2019-01-14]
+
+<img width=300 src="https://user-images.githubusercontent.com/19919184/52522494-6f5e2400-2cc9-11e9-9da6-b2ff78b05dcd.JPG" alt="damesitessugata_20190209_1a">  
+
+**_Damesites_ _sugata_**  
+
+    - Damesites sugata
+    - Loc: Hokkaido, Japan
+    - Picture was taken by Yuji Sode on [2019-02-09]
