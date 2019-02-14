@@ -1,6 +1,6 @@
 # Genus _Zelandites_
 
-![zelanditessp_20190214_1a](https://user-images.githubusercontent.com/19919184/52773649-d7708980-307e-11e9-8c4e-abba0b4774b5.JPG)  
+<img width=300 src="https://user-images.githubusercontent.com/19919184/52773649-d7708980-307e-11e9-8c4e-abba0b4774b5.JPG" alt="zelanditessp_20190214_1a">  
 
 **_Zelandites_ sp.**  
 
