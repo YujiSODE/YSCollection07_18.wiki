@@ -1,10 +1,10 @@
 # Genus _Polyptychoceras_
 
-![PolyptychocerasPseudogaultinum_20191029_1a](https://user-images.githubusercontent.com/19919184/67932362-1e9bac00-fc07-11e9-9d83-cb8d7714bd2a.JPG)
-![PolyptychocerasPseudogaultinum_20191029_1b](https://user-images.githubusercontent.com/19919184/67932363-1e9bac00-fc07-11e9-8875-edf0cb63a8e9.JPG)
-![PolyptychocerasPseudogaultinum_20191029_1c](https://user-images.githubusercontent.com/19919184/67932364-1e9bac00-fc07-11e9-9f02-8d17be1d16e4.JPG)
-![PolyptychocerasPseudogaultinum_20191029_1d](https://user-images.githubusercontent.com/19919184/67932365-1e9bac00-fc07-11e9-9033-f125d16bed31.JPG)
-![PolyptychocerasPseudogaultinum_20191029_1e](https://user-images.githubusercontent.com/19919184/67932366-1f344280-fc07-11e9-8e96-8b3260852db6.JPG)  
+<img width=300 src="https://user-images.githubusercontent.com/19919184/67932362-1e9bac00-fc07-11e9-9d83-cb8d7714bd2a.JPG" alt="PolyptychocerasPseudogaultinum_20191029_1a">
+<img width=300 src="https://user-images.githubusercontent.com/19919184/67932363-1e9bac00-fc07-11e9-8875-edf0cb63a8e9.JPG" alt="PolyptychocerasPseudogaultinum_20191029_1b">
+<img width=300 src="https://user-images.githubusercontent.com/19919184/67932364-1e9bac00-fc07-11e9-9f02-8d17be1d16e4.JPG" alt="PolyptychocerasPseudogaultinum_20191029_1c">
+<img width=300 src="https://user-images.githubusercontent.com/19919184/67932365-1e9bac00-fc07-11e9-9033-f125d16bed31.JPG" alt="PolyptychocerasPseudogaultinum_20191029_1d">
+<img width=300 src="https://user-images.githubusercontent.com/19919184/67932366-1f344280-fc07-11e9-8e96-8b3260852db6.JPG" alt="PolyptychocerasPseudogaultinum_20191029_1e">  
 
 **_Polyptychoceras_ _pseudogaultinum_: `1a` to `1e`**  
 
