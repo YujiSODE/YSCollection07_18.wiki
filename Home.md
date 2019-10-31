@@ -13,6 +13,7 @@ Welcome to the `YSCollection07_18`!
 - [_Apiotrigonia_](https://github.com/YujiSODE/YSCollection07_18/wiki/Apiotrigonia)
 
 ### Class Cephalopoda
+- [_Polyptychoceras_](https://github.com/YujiSODE/YSCollection07_18/wiki/Polyptychoceras)
 - [_Heteroptychoceras_](https://github.com/YujiSODE/YSCollection07_18/wiki/Heteroptychoceras)
 - [_Zelandites_](https://github.com/YujiSODE/YSCollection07_18/wiki/Zelandites)
 - [_Baculites_](https://github.com/YujiSODE/YSCollection07_18/wiki/Baculites)
