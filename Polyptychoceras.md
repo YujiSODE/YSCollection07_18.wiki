@@ -11,3 +11,11 @@
     - Polyptychoceras pseudogaultinum
     - Loc: Hokkaido, Japan
     - Picture was taken by Yuji Sode on [2019-10-29]
+
+<img width=300 src="https://user-images.githubusercontent.com/19919184/67932653-9ec21180-fc07-11e9-9348-c1fd43908ea7.JPG" alt="PolyptychocerasPseudogaultinum_20191029_2a">  
+
+**_Polyptychoceras_ _pseudogaultinum_**  
+
+    - Polyptychoceras pseudogaultinum
+    - Loc: Hokkaido, Japan
+    - Picture was taken by Yuji Sode on [2019-10-29]
