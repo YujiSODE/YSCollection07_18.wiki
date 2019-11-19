@@ -20,3 +20,10 @@
     - Loc: Hokkaido, Japan
     - Picture was taken by Yuji Sode on [2019-11-19]
 
+<img width=300 src="https://user-images.githubusercontent.com/19919184/69152998-cfb7a700-0b20-11ea-8c16-e3fdb3c2e673.JPG" alt="BaculitesTanakae_20191119_1a">  
+
+**_Baculites_ _tanakae_**  
+
+    - Baculites tanakae
+    - Loc: Hokkaido, Japan
+    - Picture was taken by Yuji Sode on [2019-11-19]
