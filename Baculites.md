@@ -9,3 +9,14 @@
     - Baculites aff. uedae
     - Loc: Hokkaido, Japan
     - Picture was taken by Yuji Sode on [2019-02-09]
+
+<img width=300 src="https://user-images.githubusercontent.com/19919184/69152717-4b652400-0b20-11ea-92da-3eede3873d70.JPG" alt="BaculitesAffTanakae_20191119_1a">
+<img width=300 src="https://user-images.githubusercontent.com/19919184/69152718-4b652400-0b20-11ea-91f7-e885249c8951.JPG" alt="BaculitesAffTanakae_20191119_2a">
+<img width=300 src="https://user-images.githubusercontent.com/19919184/69152720-4b652400-0b20-11ea-843a-6e257f5ed60e.JPG" alt="BaculitesAffTanakae_20191119_3a">  
+
+**_Baculites_ aff. _tanakae_**  
+
+    - Baculites aff. tanakae
+    - Loc: Hokkaido, Japan
+    - Picture was taken by Yuji Sode on [2019-11-19]
+
