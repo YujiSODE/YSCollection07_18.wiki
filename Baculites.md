@@ -27,3 +27,13 @@
     - Baculites tanakae
     - Loc: Hokkaido, Japan
     - Picture was taken by Yuji Sode on [2019-11-19]
+
+<img width=300 src="https://user-images.githubusercontent.com/19919184/69224523-13adb900-0bc0-11ea-97b4-06771e2611a3.JPG" alt="BaculitesAffUedaeInFecalPellets_20191120_1a">
+<img width=300 src="https://user-images.githubusercontent.com/19919184/69224524-13adb900-0bc0-11ea-9629-f9f9fe2fc97d.JPG" alt="BaculitesAffUedaeInFecalPellets_20191120_1b">
+<img width=300 src="https://user-images.githubusercontent.com/19919184/69224910-b23a1a00-0bc0-11ea-929d-af2d2743eab8.JPG" alt="BaculitesAffUedaeInFecalPellets_20191120_1AandB">  
+
+**_Baculites_ aff. _uedae_ in fecal pellets: `1a` to `1b`, and `1a and b`**  
+
+    - Baculites aff. uedae
+    - Loc: Hokkaido, Japan
+    - Picture was taken by Yuji Sode on [2019-11-20]
