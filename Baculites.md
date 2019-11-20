@@ -32,7 +32,7 @@
 <img width=300 src="https://user-images.githubusercontent.com/19919184/69224524-13adb900-0bc0-11ea-9629-f9f9fe2fc97d.JPG" alt="BaculitesAffUedaeInFecalPellets_20191120_1b">
 <img width=300 src="https://user-images.githubusercontent.com/19919184/69224910-b23a1a00-0bc0-11ea-929d-af2d2743eab8.JPG" alt="BaculitesAffUedaeInFecalPellets_20191120_1AandB">  
 
-**_Baculites_ aff. _uedae_ in fecal pellets: `1a` to `1b`, and `1a and b`**  
+**_Baculites_ aff. _uedae_ in fecal pellets**  
 
     - Baculites aff. uedae
     - Loc: Hokkaido, Japan
