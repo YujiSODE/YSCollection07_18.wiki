@@ -20,8 +20,8 @@
     - Loc: Hokkaido, Japan
     - Picture was taken by Yuji Sode on [2019-02-08]
 
-![HyphantocerasOrientale_20191128_1a](https://user-images.githubusercontent.com/19919184/69783970-06b04b80-11f8-11ea-8b45-2f509b5e5383.JPG)
-![HyphantocerasOrientale_20191128_2a](https://user-images.githubusercontent.com/19919184/69783971-06b04b80-11f8-11ea-9920-9a05bea009a3.JPG)  
+<img width=300 src="https://user-images.githubusercontent.com/19919184/69783970-06b04b80-11f8-11ea-8b45-2f509b5e5383.JPG" alt="HyphantocerasOrientale_20191128_1a">
+<img width=300 src="https://user-images.githubusercontent.com/19919184/69783971-06b04b80-11f8-11ea-9920-9a05bea009a3.JPG" alt="HyphantocerasOrientale_20191128_2a">  
 
 **_Hyphantoceras_ _orientale_**  
 
