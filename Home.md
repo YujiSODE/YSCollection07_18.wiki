@@ -5,6 +5,7 @@ Welcome to the `YSCollection07_18`!
 - [_Avellana_](https://github.com/YujiSODE/YSCollection07_18/wiki/Avellana)
 - [_Serpulorbis_](https://github.com/YujiSODE/YSCollection07_18/wiki/Serpulorbis)
 - [_Tonna_](https://github.com/YujiSODE/YSCollection07_18/wiki/Tonna)
+- [Other Gastropods](https://github.com/YujiSODE/YSCollection07_18/wiki/Other-Gastropods)
 
 ### Class Bivalvia
 - [_Inoceramus_](https://github.com/YujiSODE/YSCollection07_18/wiki/Inoceramus)
