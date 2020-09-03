@@ -33,7 +33,7 @@ Welcome to the `YSCollection07_18`!
 
 ## Phylum Chordata
 ## Subphylum Vertebrata
-- [Vertebrae](https://github.com/YujiSODE/YSCollection07_18/wiki/)
+- [Vertebrae](https://github.com/YujiSODE/YSCollection07_18/wiki/Vertebrae)
 ______
 # How to cite sample image
 ## All sample images in `YSCollection07_18` are offered as free materials.
