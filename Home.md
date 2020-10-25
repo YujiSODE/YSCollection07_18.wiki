@@ -30,6 +30,7 @@ Welcome to the `YSCollection07_18`!
 ## Subphylum Crustacea
 ### Class Malacostraca
 - [_Linuparus_](https://github.com/YujiSODE/YSCollection07_18/wiki/Linuparus)
+- [Majoidea](https://github.com/YujiSODE/YSCollection07_18/wiki/Majoidea)
 
 ## Phylum Chordata
 ## Subphylum Vertebrata
