@@ -26,6 +26,9 @@ Welcome to the `YSCollection07_18`!
 - [_Neophylloceras_](https://github.com/YujiSODE/YSCollection07_18/wiki/Neophylloceras)
 - [_Damesites_](https://github.com/YujiSODE/YSCollection07_18/wiki/Damesites)
 
+### Class Polyplacophora
+- [_Acanthopleura_](#)
+
 ## Phylum Arthropoda
 ## Subphylum Crustacea
 ### Class Malacostraca
