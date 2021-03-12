@@ -27,7 +27,7 @@ Welcome to the `YSCollection07_18`!
 - [_Damesites_](https://github.com/YujiSODE/YSCollection07_18/wiki/Damesites)
 
 ### Class Polyplacophora
-- [_Acanthopleura_](#)
+- [_Acanthopleura_](https://github.com/YujiSODE/YSCollection07_18/wiki/Acanthopleura)
 
 ## Phylum Arthropoda
 ## Subphylum Crustacea
