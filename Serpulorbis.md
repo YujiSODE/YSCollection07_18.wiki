@@ -15,3 +15,18 @@
     - Serpulorbis imbricatus
     - Loc: Ehime, Japan
     - Picture was taken by Yuji Sode on [2019-01-11]
+
+![SerpulorbisImbricatusBody_20140510p10_1a](https://user-images.githubusercontent.com/19919184/112286791-08e0c800-8ccf-11eb-8ef2-da8c35e06da3.JPG)
+![SerpulorbisImbricatusBody_20140510p10_1b](https://user-images.githubusercontent.com/19919184/112286819-11390300-8ccf-11eb-9c90-1776ccbc698e.JPG)
+![SerpulorbisImbricatusBody_20140510p10_1c](https://user-images.githubusercontent.com/19919184/112286838-18601100-8ccf-11eb-8511-ef0b0c843f27.JPG)
+![SerpulorbisImbricatusBody_20140510p10_1d](https://user-images.githubusercontent.com/19919184/112286910-29108700-8ccf-11eb-97f6-ebea7e040c97.JPG)
+![SerpulorbisImbricatusBody_20140510p10_1e](https://user-images.githubusercontent.com/19919184/112286953-33cb1c00-8ccf-11eb-8278-67755bba030a.JPG)
+![SerpulorbisImbricatusBody_20140510p10_1f](https://user-images.githubusercontent.com/19919184/112287074-52311780-8ccf-11eb-8712-ff84ab7e413c.JPG)  
+
+**_Serpulorbis_ _imbricatus_: `1a` to `1f`**  
+
+    - Serpulorbis imbricatus
+    - Loc: Ehime, Japan
+    - it was sampled on [2014-05-10]
+    - Picture was taken by Yuji Sode on [2014-05-15]
+    - body of sample has not been preserved because it was rotten
