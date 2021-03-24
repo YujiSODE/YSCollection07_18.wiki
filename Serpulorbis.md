@@ -23,7 +23,7 @@
 ![SerpulorbisImbricatusBody_20140510p10_1e](https://user-images.githubusercontent.com/19919184/112286953-33cb1c00-8ccf-11eb-8278-67755bba030a.JPG)
 ![SerpulorbisImbricatusBody_20140510p10_1f](https://user-images.githubusercontent.com/19919184/112287074-52311780-8ccf-11eb-8712-ff84ab7e413c.JPG)  
 
-**_Serpulorbis_ _imbricatus_: `1a` to `1f`**  
+**_Serpulorbis_ _imbricatus_**  
 
     - Serpulorbis imbricatus
     - Loc: Ehime, Japan
