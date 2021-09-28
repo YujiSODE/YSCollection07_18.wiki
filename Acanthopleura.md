@@ -9,3 +9,16 @@
     - Acanthopleura japonica
     - Loc: Shizuoka, Japan
     - Picture was taken by Yuji Sode on [2021-03-11]
+
+![AcanthopleuraJaponica_20210928_1a](https://user-images.githubusercontent.com/19919184/135098166-08c403db-ec34-4246-98c9-02d2a8965298.JPG)
+![AcanthopleuraJaponica_20210928_1b](https://user-images.githubusercontent.com/19919184/135098190-70ebfb3a-718f-431b-9582-7c091325b170.JPG)
+![AcanthopleuraJaponica_20210928_2a](https://user-images.githubusercontent.com/19919184/135098339-228d0b43-4735-4b30-bdb5-2496c707404e.JPG)
+![AcanthopleuraJaponica_20210928_3a](https://user-images.githubusercontent.com/19919184/135098363-0d248b4e-4fc4-4d6f-b2b7-8f6f2b98984f.JPG)
+![AcanthopleuraJaponica_20210928_4a](https://user-images.githubusercontent.com/19919184/135098375-a95198a8-7286-403e-a765-03b0176337d0.JPG)
+![AcanthopleuraJaponica_20210928_5a](https://user-images.githubusercontent.com/19919184/135098387-b66dba37-bc31-4f81-8198-4424d55b6a10.JPG)  
+
+**_Acanthopleura_ _japonica_**  
+
+    - Acanthopleura japonica
+    - Loc: Shizuoka, Japan
+    - Picture was taken by Yuji Sode on [2021-09-28]
