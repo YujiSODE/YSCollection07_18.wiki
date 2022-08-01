@@ -1,4 +1,4 @@
-# Hyphantoceras
+# Genus _Hyphantoceras_
 
 <img width=300 src="https://user-images.githubusercontent.com/19919184/51436763-aea2e180-1cd6-11e9-9509-bae5d70c5ccb.JPG" alt="hyphantocerasorientale_20190120_1a">
 <img width=300 src="https://user-images.githubusercontent.com/19919184/51436764-aea2e180-1cd6-11e9-91e7-c9f2a49c6f9e.JPG" alt="hyphantocerasorientale_20190120_1b">
