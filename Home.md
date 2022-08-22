@@ -8,13 +8,18 @@ Welcome to the `YSCollection07_18`!
 - [Other Gastropods](https://github.com/YujiSODE/YSCollection07_18/wiki/Other-Gastropods)
 
 ### Class Bivalvia
+#### Subclass Pteriomorphia
 - [_Inoceramus_](https://github.com/YujiSODE/YSCollection07_18/wiki/Inoceramus)
 - [_Nanonavis_](https://github.com/YujiSODE/YSCollection07_18/wiki/Nanonavis)
+
+##### Subclass Protobranchia
 - [_Acila_](https://github.com/YujiSODE/YSCollection07_18/wiki/Acila)
+
+#### Subclass Palaeoheterodonta
 - [_Apiotrigonia_](https://github.com/YujiSODE/YSCollection07_18/wiki/Apiotrigonia)
 
 ### Class Cephalopoda
-### Subclass Ammonoidea
+#### Subclass Ammonoidea
 - [_Polyptychoceras_](https://github.com/YujiSODE/YSCollection07_18/wiki/Polyptychoceras)
 - [_Heteroptychoceras_](https://github.com/YujiSODE/YSCollection07_18/wiki/Heteroptychoceras)
 - [_Zelandites_](https://github.com/YujiSODE/YSCollection07_18/wiki/Zelandites)
