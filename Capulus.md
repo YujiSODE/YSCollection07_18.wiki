@@ -11,13 +11,11 @@
     - Loc: Hokkaido, Japan
     - Picture was taken by Yuji Sode on [2022-11-13]
 
-<img width=300 src="https://*" alt="SerpulorbisImbricatusBody_20140510p10_1a">
-<img width=300 src="https://*" alt="SerpulorbisImbricatusBody_20140510p10_1f">  
+<img width=300 src="https://user-images.githubusercontent.com/19919184/202627768-f6f0eaea-3e75-490d-b669-3d1a28002a00.JPG" alt="CapulusSp_20221118_1a">
+<img width=300 src="https://user-images.githubusercontent.com/19919184/202627782-06fbb869-7df1-4e98-9d72-f5d3cd156dfe.JPG" alt="CapulusSp_20221118_2a">  
 
-**_Serpulorbis_ _imbricatus_**  
+**_Capulus_ sp.**  
 
-    - Serpulorbis imbricatus
-    - Loc: Ehime, Japan
-    - it was sampled on [2014-05-10]
-    - Picture was taken by Yuji Sode on [2014-05-15]
-    - body of sample has not been preserved because it was rotten
+    - Capulus sp.
+    - Loc: Hokkaido, Japan
+    - Picture was taken by Yuji Sode on [2022-11-18]
