@@ -2,10 +2,10 @@ Welcome to the `YSCollection07_18`!
 # Contents
 ## Phylum Mollusca
 ### Class Gastropoda
-- [_Cellana_](https://github.com/YujiSODE/YSCollection07_18/wiki/Cellana)
 - [_Avellana_](https://github.com/YujiSODE/YSCollection07_18/wiki/Avellana)
 - [_Serpulorbis_](https://github.com/YujiSODE/YSCollection07_18/wiki/Serpulorbis)
 - [_Tonna_](https://github.com/YujiSODE/YSCollection07_18/wiki/Tonna)
+- [_Cellana_](https://github.com/YujiSODE/YSCollection07_18/wiki/Cellana)
 - [Other Gastropods](https://github.com/YujiSODE/YSCollection07_18/wiki/Other-Gastropods)
 
 ### Class Bivalvia
