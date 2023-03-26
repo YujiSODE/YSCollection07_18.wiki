@@ -5,10 +5,11 @@ Welcome to the `YSCollection07_18`!
 #### Order Cephalaspidea
 - [_Avellana_](https://github.com/YujiSODE/YSCollection07_18/wiki/Avellana)
 
-####
+#### Order Patellogastropoda
+- [_Cellana_](https://github.com/YujiSODE/YSCollection07_18/wiki/Cellana)
+
 - [_Serpulorbis_](https://github.com/YujiSODE/YSCollection07_18/wiki/Serpulorbis)
 - [_Tonna_](https://github.com/YujiSODE/YSCollection07_18/wiki/Tonna)
-- [_Cellana_](https://github.com/YujiSODE/YSCollection07_18/wiki/Cellana)
 - [_Capulus_](https://github.com/YujiSODE/YSCollection07_18/wiki/Capulus)
 
 #### [Other Gastropods](https://github.com/YujiSODE/YSCollection07_18/wiki/Other-Gastropods)
