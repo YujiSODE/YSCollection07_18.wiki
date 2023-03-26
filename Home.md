@@ -33,12 +33,12 @@ Welcome to the `YSCollection07_18`!
 - [_Zelandites_](https://github.com/YujiSODE/YSCollection07_18/wiki/Zelandites)
 - [_Baculites_](https://github.com/YujiSODE/YSCollection07_18/wiki/Baculites)
 - [_Tetragonites_](https://github.com/YujiSODE/YSCollection07_18/wiki/Tetragonites)
-- [Aptychi](https://github.com/YujiSODE/YSCollection07_18/wiki/Aptychi)
 - [_Hyphantoceras_](https://github.com/YujiSODE/YSCollection07_18/wiki/Hyphantoceras)
 - [_Hauericeras_](https://github.com/YujiSODE/YSCollection07_18/wiki/Hauericeras)
 - [_Eupachydiscus_](https://github.com/YujiSODE/YSCollection07_18/wiki/Eupachydiscus)
 - [_Neophylloceras_](https://github.com/YujiSODE/YSCollection07_18/wiki/Neophylloceras)
 - [_Damesites_](https://github.com/YujiSODE/YSCollection07_18/wiki/Damesites)
+- [Aptychi](https://github.com/YujiSODE/YSCollection07_18/wiki/Aptychi)
 
 ### Class Polyplacophora
 - [_Acanthopleura_](https://github.com/YujiSODE/YSCollection07_18/wiki/Acanthopleura)
